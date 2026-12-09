@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5000"
-        IMAGE_NAME = "abh-app"
+        IMAGE_NAME = "varsha"
     }
 
     stages {
@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
+                bat 'C:\\Users\\varsh\\AppData\\Local\\Programs\\Python\\Python312\\python.exe'
             }
         }
 
